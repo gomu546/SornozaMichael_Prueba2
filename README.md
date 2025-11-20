@@ -1,6 +1,6 @@
-# 🧬 Prueba de Programación II - Simulación de Jerarquías y Mutación
+# Prueba de Programación II - Simulación de Jerarquías y Mutación
 
-Este repositorio contiene el desarrollo de la **Prueba de Programación II**, realizada como parte de la evaluación de la materia de Programación II.
+Este repositorio contiene el desarrollo de la **Prueba de Programación II**. 
 
 ---
 
@@ -16,4 +16,5 @@ Este repositorio contiene el desarrollo de la **Prueba de Programación II**, re
 
 ## 🔗 Repositorio en GitHub
 
-El código completo y el historial de desarrollo se encuentran disponibles en el siguiente enlace:
+https://github.com/gomu546/SornozaMichael_Prueba2
+
